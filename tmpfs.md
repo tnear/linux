@@ -8,7 +8,7 @@
 
 ```bash
 cd /tmp
-mkdir ramdisk # create directory to be the ram disk
+mkdir ramdisk  # create directory to be the ram disk
 
 sudo mount -t tmpfs -o size=1024m myramdisk ramdisk
 ```

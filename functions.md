@@ -42,7 +42,7 @@ return_string() {
 # use $(...) to capture stdout via command substitution.
 # this returns the string from return_string()
 str=$(return_string)
-echo "$str" # outputs 'my return value'
+echo "$str"  # outputs 'my return value'
 ```
 
 ## Local variables
