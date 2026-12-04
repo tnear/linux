@@ -5,7 +5,7 @@
 See also: [`man`](man.md), [`more`](more.md)
 
 ## Basic usage
-```
+```bash
 $ less /etc/passwd
 ```
 

@@ -9,20 +9,21 @@ See also: [`htop`](htop.md), [`free`](free.md)
 ## Basic usage
 ```bash
 # show all processes
-top
+$ top
 
 # show specific pid
-top -p <pid>
+$ top -p <pid>
 
 # show threads for a pid
-top -p <pid> -H
+$ top -p <pid> -H
 ```
 
 ## Banner
 
 ### Load average
-```
-$ top - 12:47:24 up  8:21,  1 user,  load average: 0.44, 0.27, 0.25
+```bash
+$ top
+12:47:24 up  8:21,  1 user,  load average: 0.44, 0.27, 0.25
 ```
 
 - `12:47:24`: current time
@@ -93,7 +94,7 @@ MiB Swap:   1024.0 total,    477.1 free,    546.9 used.   2199.3 avail Mem
 
 ```bash
 $ top -u <user>  # basic syntax
-$ top -u root  # show for root user
+$ top -u root    # show for root user
 ```
 
 ## Interactive sort
