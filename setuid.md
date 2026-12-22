@@ -22,7 +22,7 @@ $ chmod +s f.txt
 
 # Verify 'S' bit in permissions
 $ ll f.txt
--rwSr-Sr-- 1 kali kali 0 Mar 25 16:25 f.txt
+-rwSr-Sr-- 1 user user 0 Mar 25 16:25 f.txt
 
 # alt syntax: chmod 4xxx f.txt  # 4 denotes setuid
 ```
