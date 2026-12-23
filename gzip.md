@@ -2,7 +2,7 @@ GZIP
 
 `gzip` - compress or expand files
 
-See also: [`gunzip`](gunzip.md), [`zcat`](zcat.md), [`tar`](tar.md)
+See also: [`gunzip`](gunzip.md), [`zcat`](zcat.md), [`tar`](tar.md), [`pigz`](pigz.md)
 
 ## Comparison with `zip`
 See [`zip`](zip.md#comparison-with-gzip).
